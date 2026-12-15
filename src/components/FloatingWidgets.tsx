@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ASSETS, buildWhatsAppUrl } from '../data/ctAlvimData';
+import { buildWhatsAppUrl } from '../data/ctAlvimData';
 import type { LiveBusinessStatus } from '../utils/businessHours';
 import { QUICK_CHIPS, getAssistantReply } from '../utils/chatAssistant';
 import { ChatSupportIcon, CloseIcon, SendIcon, WhatsAppIcon } from './Icons';
@@ -88,15 +88,8 @@ export const FloatingWidgets: React.FC<FloatingWidgetsProps> = ({ liveStatus }) 
           {/* Fixed Header */}
           <div className="shrink-0 flex items-center justify-between gap-2 border-b border-[#EFEAE2] dark:border-white/[0.08] bg-[#FAF8F5] dark:bg-[#12100E] px-3.5 py-2.5">
             <div className="flex items-center gap-2.5 min-w-0">
-              <span className="h-8 w-8 rounded-full aspect-square overflow-hidden border border-[#E7E2DA] dark:border-white/15 bg-[#12100E] shrink-0 block">
-                <img
-                  src={ASSETS.logo}
-                  alt="CT Alvim"
-                  loading="eager"
-                  decoding="sync"
-                  referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover"
-                />
+              <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#F26513]/75 bg-[#1B1815] shrink-0">
+                <ChatSupportIcon className="w-5 h-5 text-[#F26513]" />
               </span>
               <div className="min-w-0">
                 <p className="text-xs font-bold text-[#1A1715] dark:text-[#F5F2EE] truncate">
@@ -204,9 +197,9 @@ export const FloatingWidgets: React.FC<FloatingWidgetsProps> = ({ liveStatus }) 
             onClick={() => setChatOpen(true)}
             aria-label="Abrir atendimento rápido CT Alvim"
             title="Atendimento rápido CT Alvim"
-            className="flex h-13 w-13 items-center justify-center rounded-full border border-[#E7E2DA] dark:border-white/[0.14] bg-[#1A1715] dark:bg-[#F26513] text-white shadow-lg hover:bg-[#F26513] dark:hover:bg-[#EA580C] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F26513] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#12100E]"
+            className="group flex h-14 w-14 items-center justify-center rounded-full border-[1.5px] border-[#F26513]/85 bg-[#1B1815] shadow-[0_8px_24px_rgba(0,0,0,0.45)] hover:border-[#FF7B29] hover:-translate-y-0.5 transition-[transform,border-color,box-shadow] duration-200 motion-reduce:transition-none motion-reduce:hover:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F26513] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAF8F5] dark:focus-visible:ring-offset-[#12100E]"
           >
-            <ChatSupportIcon className="w-6 h-6" />
+            <ChatSupportIcon className="w-7 h-7 text-[#F26513] group-hover:text-[#FF7B29] transition-colors duration-200" />
           </button>
         )}
 

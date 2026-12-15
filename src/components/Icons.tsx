@@ -85,19 +85,22 @@ export const MoonIcon: React.FC<IconProps> = ({ className = 'w-5 h-5' }) => (
   </svg>
 );
 
-export const ChatSupportIcon: React.FC<IconProps> = ({ className = 'w-5 h-5' }) => (
+export const ChatSupportIcon: React.FC<IconProps> = ({ className = 'w-7 h-7' }) => (
   <svg
     viewBox="0 0 24 24"
     fill="none"
     stroke="currentColor"
-    strokeWidth="1.9"
+    strokeWidth="1.6"
     strokeLinecap="round"
     strokeLinejoin="round"
     aria-hidden="true"
     className={`shrink-0 ${className}`}
   >
-    <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.4 0-2.7-.3-3.9-.9L3 20.5l1.4-4.9A8.5 8.5 0 1 1 21 11.5Z" />
-    <path d="M8.5 10.5h7M8.5 14h4.5" />
+    <path d="M12 2.75C6.89 2.75 2.75 6.66 2.75 11.48c0 1.82.6 3.51 1.62 4.91l-.96 3.86 4.02-.95c1.38.67 2.94 1.05 4.57 1.05 5.11 0 9.25-3.91 9.25-8.87S17.11 2.75 12 2.75Z" />
+    <path d="M8.6 11.2V9.3c0-.7.5-1.2 1.2-1.2h4.4c.7 0 1.2.5 1.2 1.2v2.4c0 1.4-.9 2.5-2.2 2.8v.8H10.6v-.8c-1.2-.3-2-1.3-2-2.6v-.7Z" />
+    <path d="M10.9 8.1v2.2" />
+    <path d="M13.1 8.1v2.2" />
+    <path d="M8.6 11.1h3.6c.6 0 1 .4 1 1" />
   </svg>
 );
 
