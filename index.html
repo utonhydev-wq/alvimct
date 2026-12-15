@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CT Alvim — Centro de Treinamento | Muay Thai, Jiu-Jitsu e Judô Kids</title>
+    <meta
+      name="description"
+      content="CT Alvim — Disciplina, Evolução e Resultados. Muay Thai, Jiu-Jitsu e Judô Kids com equipamentos novos e professores experientes em Prazeres/Piedade e IPSEP. Aceita Wellhub."
+    />
+    <meta name="theme-color" content="#12100E" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/logo_luta_61db463e.jpg" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/logo_luta_61db463e.jpg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="CT Alvim — Centro de Treinamento" />
+    <meta property="og:title" content="CT Alvim — Centro de Treinamento | Muay Thai, Jiu-Jitsu e Judô Kids" />
+    <meta
+      property="og:description"
+      content="Centro de treinamento de artes marciais em Prazeres/Piedade e IPSEP. Nota 5,0 no Google, estrutura completa com 2 tatames amplos e aceita Wellhub."
+    />
+    <meta property="og:image" content="/assets/aistudio/logo_luta_61db463e.jpg" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CT Alvim — Centro de Treinamento" />
+    <meta
+      name="twitter:description"
+      content="Muay Thai, Jiu-Jitsu e Judô Kids em Prazeres/Piedade e IPSEP. Disciplina • Evolução • Resultados."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/logo_luta_61db463e.jpg" />
+
+    <!-- Fonts: Barlow Condensed (Display) + Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme before hydration (Dark default on first visit) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ct-alvim-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#FAF8F5');
+          } else {
+            document.documentElement.classList.add('dark');
+            var metaDark = document.querySelector('meta[name="theme-color"]');
+            if (metaDark) metaDark.setAttribute('content', '#12100E');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Schema.org JSON-LD (SportsActivityLocation — Real Data Only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SportsActivityLocation",
+            "name": "CT Alvim — Centro de Treinamento (Unidade Prazeres / Piedade)",
+            "description": "Centro de treinamento de artes marciais e lutas com ambiente arejado, equipamentos novos, estrutura organizada e professores experientes. Muay Thai, Jiu-Jitsu e Judô Kids.",
+            "slogan": "Disciplina • Evolução • Resultados",
+            "telephone": "+55-81-99189-9972",
+            "sameAs": [
+              "https://www.instagram.com/alvimct/",
+              "https://maps.app.goo.gl/f5Z7nXchokF3Qsb28"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "R. Prof. Severiano Tolentino, 661 - Cajueiro Seco",
+              "addressLocality": "Jaboatão dos Guararapes",
+              "addressRegion": "PE",
+              "postalCode": "54310-275",
+              "addressCountry": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "06:00",
+                "closes": "22:00"
+              }
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "5.0",
+              "reviewCount": "28"
+            }
+          },
+          {
+            "@type": "SportsActivityLocation",
+            "name": "CT Alvim — Unidade IPSEP (Alvim Muay Thai)",
+            "description": "Unidade IPSEP dedicada ao treinamento de Muay Thai (a partir de 12 anos e adulto) liderada pelo Prof. Luciano Alvim.",
+            "slogan": "Disciplina • Evolução • Resultados",
+            "telephone": "+55-81-99189-9972",
+            "sameAs": [
+              "https://www.instagram.com/alvimct/",
+              "https://maps.google.com/maps?cid=8098524448522387969"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "R. Abdias Cabral de Moura, 403 - Ipsep",
+              "addressLocality": "Recife",
+              "addressRegion": "PE",
+              "postalCode": "51350-390",
+              "addressCountry": "BR"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "5.0",
+              "reviewCount": "17"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF8F5] text-[#1A1715] dark:bg-[#12100E] dark:text-[#F5F2EE] antialiased selection:bg-[#F26513]/20 selection:text-[#F26513]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

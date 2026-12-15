@@ -1,0 +1,6 @@
+{
+  "name": "CT Alvim — Centro de Treinamento",
+  "description": "Centro de treinamento de Muay Thai, Jiu-Jitsu e Judô Kids em Prazeres/Piedade e IPSEP. Disciplina, Evolução e Resultados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
